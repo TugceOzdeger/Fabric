@@ -6,7 +6,18 @@
 # META   "kernel_info": {
 # META     "name": "synapse_pyspark"
 # META   },
-# META   "dependencies": {}
+# META   "dependencies": {
+# META     "lakehouse": {
+# META       "default_lakehouse": "5cbdb181-e678-4a86-8651-d0007bf4f42f",
+# META       "default_lakehouse_name": "Bronze_Lakehouse",
+# META       "default_lakehouse_workspace_id": "0469cb50-a313-4569-8273-f396841183c7",
+# META       "known_lakehouses": [
+# META         {
+# META           "id": "5cbdb181-e678-4a86-8651-d0007bf4f42f"
+# META         }
+# META       ]
+# META     }
+# META   }
 # META }
 
 # CELL ********************
@@ -15,6 +26,13 @@
 # as run context; neither parameter filters or routes the ingestion.
 processing_date = ""
 environment = "dev"
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
 
 # CELL ********************
 
